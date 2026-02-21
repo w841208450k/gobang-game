@@ -1,0 +1,29 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 临时文件
+*.tmp
+*.temp
+
+# 依赖包（太大了，必须忽略）
+node_modules/
+
+# 构建产物
+dist/
+build/
+*.js.map
+
+# 环境变量（可能包含密钥）
+.env
+.env.local
